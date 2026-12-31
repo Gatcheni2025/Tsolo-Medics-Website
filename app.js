@@ -147,6 +147,7 @@ const dayText = ()=>fmt(days[choice.day],{weekday:'short',day:'numeric',month:'s
 const bookingHead='<div class="booking-head"><img src="assets/dr-nobuhle-mbulawa.jpg" alt="">Dr Nobuhle Mbulawa</div>';
 const notice=text=>`<p class="note">${icon('info')}<span>${text}</span></p>`;
 function startBooking(key) {
+  if (typeof bookingApi !== "undefined" && bookingApi) return manageVisits(key);
   days=futureDates();
   choice={video:key==='video',category:key==='video'?'general':key,day:0,time:null,reminder:false};
   calendar();

@@ -347,3 +347,7 @@ select{width:100%;appearance:none;padding:.75rem 2rem .75rem .9rem;color:var(--i
 .doctor img{height:100%;object-fit:cover;object-position:center top}
 .booking-head img{padding:0}
 @media(max-width:760px){.portrait img{height:100%;width:min(76%,19rem);left:50%;transform:translateX(-50%);border-radius:1.8rem 1.8rem 0 0}}
+#content .field{width:100%;display:block;font:inherit;font-weight:450;padding:.85rem;border:1px solid #a7c6cd;border-radius:1rem;background:white;color:var(--ink);margin:.5rem 0 1rem}
+.visit{padding:1.2rem;margin:1rem 0;border-radius:1.25rem;background:#edf7f7}
+.visit .actions{flex-wrap:wrap;gap:1rem}
+#feedback{color:#912b25;font-size:1rem}
